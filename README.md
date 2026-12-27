@@ -223,4 +223,30 @@ Mastery OS is fully optimized for Vercel's Hobby tier.
 ```
 
 <!--TRACKER_START-->
+### Project snapshot
+
+**Total commits:** 88
+
+**Contributors:** Jalisa Malik (61) · Swayam Patel (27)
+
+**Languages:** TypeScript 99.4% · CSS 0.4% · JavaScript 0.2%
+
+**Live demo:** https://mastery-os-ten.vercel.app/
+
+### Latest commits
+
+| Commit | Message | Author | Date |
+|---|---|---|---|
+| [`336292c`](https://github.com/jalisa2106/masteryOS/commit/336292c3e0751b2d7cdaf754851da68df9f8c125) | ci: add README tracker | Jalisa Malik | 2026-12-27 |
+| [`eace42e`](https://github.com/jalisa2106/masteryOS/commit/eace42e1a6fcfbb9ec1b06b1511d3b33ff6ecd8c) | chore(data): update users/jalisa/progress.json — 2026-12-20T11:56:59.661 | jalisa2106 | 2026-12-20 |
+| [`9c9b83f`](https://github.com/jalisa2106/masteryOS/commit/9c9b83f7c4ccce90f45fe707d89ba7107e870b86) | chore(data): update users/jalisa/leetcode.json — 2026-12-20T11:56:58.436 | jalisa2106 | 2026-12-20 |
+| [`a7141be`](https://github.com/jalisa2106/masteryOS/commit/a7141bee732026b111ffb9a1b716a42ae3d03079) | chore(data): update users/jalisa/progress.json — 2026-12-16T11:53:34.489 | jalisa2106 | 2026-12-16 |
+| [`9b9b53e`](https://github.com/jalisa2106/masteryOS/commit/9b9b53e8cdcf34aa69951e8102678c1a274adf05) | chore(data): update users/jalisa/leetcode.json — 2026-12-16T11:53:32.717 | jalisa2106 | 2026-12-16 |
+| [`fa1d91f`](https://github.com/jalisa2106/masteryOS/commit/fa1d91f5b19e57f571c11efb3bfa3dad4a1a2d78) | chore(data): update users/jalisa/progress.json — 2026-10-18T10:36:55.868 | jalisa2106 | 2026-10-18 |
+| [`aa16bc3`](https://github.com/jalisa2106/masteryOS/commit/aa16bc3d26874d970209b0600a04d7d5381b8a0d) | chore(data): update users/jalisa/leetcode.json — 2026-10-18T10:36:54.893 | jalisa2106 | 2026-10-18 |
+| [`8453860`](https://github.com/jalisa2106/masteryOS/commit/84538604910cd64ab4ee9b2cccef30e12b7163ea) | chore(data): update users/jalisa/progress.json — 2026-10-16T14:42:31.227 | jalisa2106 | 2026-10-16 |
+| [`821d7ae`](https://github.com/jalisa2106/masteryOS/commit/821d7ae43e806c955eb9cba44b4750500bfec6d1) | chore(data): update users/jalisa/leetcode.json — 2026-10-16T14:42:29.708 | jalisa2106 | 2026-10-16 |
+| [`5fa0722`](https://github.com/jalisa2106/masteryOS/commit/5fa0722fd21840f6135b542bd6b9485e583627c3) | chore(data): update users/jalisa/progress.json — 2026-10-16T14:19:24.054 | jalisa2106 | 2026-10-16 |
+
+<sub>Tracker last ran: 27 Dec 2026, 04:29 PM IST</sub>
 <!--TRACKER_END-->
