@@ -796,7 +796,7 @@
           "id": "150",
           "title": "Evaluate Reverse Polish Notation",
           "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
-          "completed": false
+          "completed": true
         },
         {
           "id": "232",
